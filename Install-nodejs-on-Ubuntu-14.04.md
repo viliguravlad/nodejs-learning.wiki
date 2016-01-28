@@ -5,6 +5,8 @@
 4. sudo apt-get install nodejs
 5. sudo apt-get install npm
 6. sudo npm install -g express-generator
+7. ln -s /usr/bin/nodejs /usr/bin/node
+8. vlad@vil:~/public_html/nodejs_test$ express
 
 
 For more information go to http://askubuntu.com/questions/507034/node-js-project
