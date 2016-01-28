@@ -1,0 +1,1 @@
+Go to https://www.digitalocean.com/community/tutorials/apache-ubuntu-14-04-lts-ru
